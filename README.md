@@ -1,8 +1,8 @@
 # Hi, I'm Milad 👋
 
-a Backend developer. I build payment systems, microservices and blockchain products.
+a Full-Stack / Backend developer. I build payment systems, microservices and blockchain products.
 
-**Stack:** Node.js · NestJS · Golang · Solidity · PostgreSQL · Redis · Kafka · Docker
+**Stack:** Node.js · NestJS · React · Golang · Solidity · PostgreSQL · Redis · Kafka · Docker
 
 **Currently:** Open to remote backend / full-stack roles. Relocation is also possible.
 
